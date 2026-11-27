@@ -306,4 +306,10 @@
   <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">スケジュールされたカスタムルール実行の通知を受け取ります</block>
   <block id="4d6f8c8df934dbeca93478d52e881ed1" category="inline-link-macro">スケジュールされたカスタムルールの通知の詳細</block>
   <block id="dd5f224f383f9d68ac079aaa66d54733" category="paragraph">スケジュールされたカスタムルールの通知を有効にすると、Workload Factoryにサインインしなくても結果を取得できます。スケジュールされた実行のたびに通知を受け取るか、実行が失敗または部分的に成功した場合にのみ通知を受け取ることができます。通知は、すでに設定済みのチャネルを通じて送信されます。手動テストでは通知は送信されません。<block ref="c2a6e81c287709afa110081f310adf18" category="inline-link-macro-rx"></block></block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="doc">自動AI分析用のボリュームを追跡</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">レイテンシーの問題が検出された際に、自動AI分析の対象となるボリュームを指定できます。分析結果は72時間保存され、通知メールにも含まれるため、自分で分析を実行しなくても原因を確認できます。</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">AI分析における根本原因のより明確な説明</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">AI分析を活用することで、遅延発生の原因をより明確に把握できます。この分析では、FlexCache、容量プール、ファイルシステムに関連する問題のほか、スループットとIOPSの制限、SSDの高い使用率、書き込みの飽和、同じリソースを使用している他のボリュームに関連する問題がないかを確認します。</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">レイテンシ分析結果は72時間保持されます</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">レイテンシ分析の結果が、インターフェース上で24時間ではなく72時間表示されるようになりました。これにより、ボリュームの過去の分析結果を確認できます。</block>
 </blocks>

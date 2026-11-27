@@ -1,0 +1,30 @@
+= 自動AI分析用のボリュームを追跡
+:allow-uri-read: 
+
+
+
+
+[[track-volumes-for-automatic-ai-analysis]]
+=== 自動AI分析用のボリュームを追跡
+
+レイテンシーの問題が検出された際に、自動AI分析の対象となるボリュームを指定できます。分析結果は72時間保存され、通知メールにも含まれるため、自分で分析を実行しなくても原因を確認できます。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["遅延問題の分析について"^]。
+
+
+
+[[clearer-explanations-of-the-root-causes-in-ai-analysis]]
+=== AI分析における根本原因のより明確な説明
+
+AI分析を活用することで、遅延発生の原因をより明確に把握できます。この分析では、FlexCache、容量プール、ファイルシステムに関連する問題のほか、スループットとIOPSの制限、SSDの高い使用率、書き込みの飽和、同じリソースを使用している他のボリュームに関連する問題がないかを確認します。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["遅延問題の分析について"^]。
+
+
+
+[[latency-analysis-results-kept-for-72-hours]]
+=== レイテンシ分析結果は72時間保持されます
+
+レイテンシ分析の結果が、インターフェース上で24時間ではなく72時間表示されるようになりました。これにより、ボリュームの過去の分析結果を確認できます。
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["遅延問題の分析について"^]。
