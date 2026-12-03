@@ -35,22 +35,6 @@
   <block id="2bc4b4a88d694b207aacb90573eb4b7f" category="doc">EDAワークロード</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">AI機能の管理について</block>
   <block id="8d20116cd01bc3ce31dae628497af0dc" category="paragraph"><block ref="8d20116cd01bc3ce31dae628497af0dc" category="inline-link-macro-rx"></block></block>
-  <block id="8d8c52a0c2cdf249c1bf6acdbd825469" category="doc">認証情報とリンクに関する新しいオンボーディング体験</block>
-  <block id="4f9abf683fceb68d04e55eccea1aef30" category="paragraph">Workload Factoryは、認証情報とリンクのオンボーディング体験を改善し、より簡単に利用を開始できるようにします。アカウントを作成してログインしたら、任意のワークロードタイル（例：*Storage*）で「*Get started*」を選択すると、次のページでセットアップ手順がステップごとに案内されます。</block>
-  <block id="1641126472d40ab162e3acf05ac611ba" category="section-title">2026年8月30日</block>
-  <block id="c329a6ebc8c0891e88889203e3e31c39" category="doc">リンク作成はリンクページから利用できます</block>
-  <block id="ef8e743556b96fe2947729361cb5835f" category="paragraph">管理メニューの「リンク」ページから直接リンクを作成できるようになりました。これは、FSx for ONTAP インベントリページおよびファイルシステム概要ページに加えて利用できます。</block>
-  <block id="b65fab1584e1a15fb6cd01b1fb573a1f" category="inline-link-macro">リンクの作成について詳しくはこちらをご覧ください</block>
-  <block id="619b54ce9e8c031c19256b4d8d750363" category="doc">貯蓄計算ツールのアップデート</block>
-  <block id="e5dcb68e9a92c735dc0967956647bc80" category="paragraph">FSx for ONTAP ファイルシステム上のデータベースワークロードにおける Microsoft SQL Server ワークロードの実行コストのさまざまな要素（ストレージ、コンピューティング、SQL ライセンス、スナップショット、クローンなど）を、Elastic Block Store （EBS）、FSx for Windows File Server、およびオンプレミスストレージと比較できます。この比較には、表示、計画、分析の権限のみを使用します。</block>
-  <block id="fa97573f07318758714d48498eeb8beb" category="inline-link-macro">データベースワークロードのコスト削減策を探る</block>
-  <block id="99e479d341973e05fca0c15ab9ffdad2" category="list-text"><block ref="99e479d341973e05fca0c15ab9ffdad2" category="inline-link-macro-rx"></block></block>
-  <block id="a5ca0e96d815aa95d08fcc15e4dee05c" category="inline-link-macro">データベースワークロードの権限</block>
-  <block id="6c371a91504dc6f98ab6ece596f7ab2f" category="list-text"><block ref="6c371a91504dc6f98ab6ece596f7ab2f" category="inline-link-macro-rx"></block></block>
-  <block id="c82db17d9640cb358a39977100613e95" category="section-title">ワークロードの特定</block>
-  <block id="9c2440b961ba52df8467b29a146f98ba" category="list-text">Workload Factory は、別のリージョンにデプロイされた FSx for ONTAP ストレージに接続されたホストのワークロードを識別できるようになりました。</block>
-  <block id="c48db719590b6821db48e6238f4be1c4" category="list-text">ワークロード検出ロジックの改善により、より多くのワークロードタイプを検出できるようになり、検出結果の精度が向上しました。</block>
-  <block id="5755a9e38430cc58eec03f6a091d949b" category="paragraph"><block ref="3b334f327ff595e44f743e1d47e519c8" category="inline-link-macro-rx"></block>。</block>
   <block id="08b543f700a568688a9f78d874d0ce8b" category="doc">SSD容量に関する通知機能の強化</block>
   <block id="f37e9239265205bdf39af7b4def6f75a" category="paragraph">SSD容量管理の通知に、自動化の失敗をトラブルシューティングするための詳細なエラーメッセージが含まれるようになりました。容量増加の成功、増加操作中のエラー、容量チェックの失敗、しきい値警告、および推奨事項について通知が送信されます。エラーの詳細には、権限の不足、同時更新の進行中、AWSクールダウン期間、またはCloudWatchメトリック取得の問題など、具体的な失敗理由が含まれます。</block>
   <block id="4a3354724a06bbb8040fa512f39a5e07" category="inline-link-macro">SSDの容量管理について</block>
@@ -312,4 +296,28 @@
   <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">AI分析を活用することで、遅延発生の原因をより明確に把握できます。この分析では、FlexCache、容量プール、ファイルシステムに関連する問題のほか、スループットとIOPSの制限、SSDの高い使用率、書き込みの飽和、同じリソースを使用している他のボリュームに関連する問題がないかを確認します。</block>
   <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">レイテンシ分析結果は72時間保持されます</block>
   <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">レイテンシ分析の結果が、インターフェース上で24時間ではなく72時間表示されるようになりました。これにより、ボリュームの過去の分析結果を確認できます。</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factoryに、Well-Architectedダッシュボードの以下の機能強化が追加されました。</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">ウェルアーキテクチャ分析におけるSAP HANAワークロードに関する新たな推奨事項</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory は、FSx for ONTAP ファイルシステムの Well-Architected 分析に、以下の SAP HANA 構成を含めるようになりました：</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*SAP HANAのランサムウェア対策*：SAP HANAのデータおよびログボリュームでNetAppのAIによる自律型ランサムウェア対策（ARP/AI）を無効にし、SnapCenterの改ざん防止スナップショットで保護することを推奨します。</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*単一可用性ゾーン展開*：SAP HANAのデータおよびログボリュームを単一AZファイルシステムに配置することを推奨します。</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*SAP HANA専用のストレージVM*：SAP HANA専用のストレージVMの使用を推奨します。</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*データボリュームとログボリューム用にストレージVMを分ける*：SAP HANAのデータボリュームとログボリュームは、別々のストレージVMから提供することを推奨します。</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*専用ボリューム*：SAP HANAのデータ、ログ、および共有ボリュームを別々に使用することをお勧めします。</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*ボリュームスタイル*：SAP HANAのデータ、ログ、および共有ボリュームには、FlexVolボリュームを推奨します。</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大転送サイズ*：SAP HANA を提供するストレージ VM では、NFS TCP 最大転送サイズを 262144 に設定することをお勧めします。</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*サブネットの配置*：SAP HANA を実行する EC2 インスタンスは、SAP HANA ボリュームを保持するファイルシステムと同じサブネットにデプロイすることをお勧めします。</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*アプリケーション整合性スナップショット*：SAP HANAデータボリュームを、SAP HANA用SnapCenterプラグインまたはSAP HANAデータスナップショットで保護することを推奨します。</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*コールドデータ階層化*：アクティブなデータベースデータがハイパフォーマンスストレージに保持されるように、SAP HANAのデータ、ログ、および共有ボリュームには「なし」の階層化ポリシーを推奨します。</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">優れたアーキテクチャ分析におけるKubernetesワークロードに関する新たな推奨事項</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factoryは、FSx for ONTAPファイルシステムの適切なアーキテクチャ分析に以下のKubernetes構成を含めるようになりました：</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*スナップショットの有効期限*：Kubernetesとストレージの同期を維持するために、KubernetesでVolumeSnapshotを削除することを推奨します。</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*非アクティブなNASボリューム*および*非アクティブなブロックデバイス*：データを容量プール層にアーカイブするか、Kubernetesの永続ボリュームを削除することを推奨します。</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*Kubernetes永続ボリュームにはTridentを使用する*：Kubernetesがボリュームのライフサイクル全体を管理できるように、NetApp Tridentを使用してKubernetes永続ボリュームをプロビジョニングすることを推奨します。</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Tridentプロビジョニングモデル*：大規模なKubernetes環境にはTrident NAS Economyプロビジョニングを使用することを推奨します。</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*ボリューム数*：ファイルシステムがボリューム制限に達する前にボリューム数を減らすことを推奨します。そうすることで、Kubernetes は制限に達したあとに新しい永続ボリュームを作成できます。</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*ボリューム容量のヘッドルーム*：Kubernetes永続ボリュームのバックエンドとなるボリュームについては、ボリュームのサイズを変更するのではなく、永続ボリューム要求を拡張するか、Tridentの_Autogrow Policy_を使用することを推奨します。80%のしきい値は変更されていません。</block>
+  <block id="b6af150d5d6c3f82f920761fd66f2565" category="inline-link-macro">優れたアーキテクチャに基づく分析の詳細をご確認ください。</block>
+  <block id="8e4dacfb945c258df13bc60bbad7d217" category="paragraph"><block ref="8e4dacfb945c258df13bc60bbad7d217" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
 </blocks>
